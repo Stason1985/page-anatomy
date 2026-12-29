@@ -1,0 +1,20 @@
+{
+  "name": "io.github.Stason1985/page-anatomy",
+  "version": "0.1.0",
+  "description": "Даёт структуру страницы под задачу с лимитами слов, набор мета-тегов и чек-лист из 14 пунктов перед публикацией: SEO, доступность, производительность, форма, адаптив.",
+  "title": "Page Anatomy — карта страницы и чек-лист",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "page-anatomy-spru",
+      "version": "0.1.0"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp"
+    }
+  ]
+}

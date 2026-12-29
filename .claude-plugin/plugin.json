@@ -1,0 +1,25 @@
+{
+  "name": "page-anatomy",
+  "version": "0.1.0",
+  "description": "Даёт структуру страницы под задачу с лимитами слов, набор мета-тегов и чек-лист из 14 пунктов перед публикацией: SEO, доступность, производительность, форма, адаптив.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/page-anatomy",
+  "license": "MIT",
+  "keywords": [
+    "page-anatomy",
+    "page",
+    "structure",
+    "seo",
+    "checklist",
+    "outline",
+    "структура",
+    "чек-лист",
+    "сео"
+  ],
+  "skills": [
+    "./skills/page-anatomy"
+  ]
+}

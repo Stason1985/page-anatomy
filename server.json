@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/page-anatomy",
+  "description": "Даёт структуру страницы под задачу с лимитами слов, набор мета-тегов и чек-лист из 14 пунктов перед публикацией: SEO, доступность, производительность, форма, адаптив.",
+  "version": "0.1.0",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp",
+  "title": "Page Anatomy — карта страницы и чек-лист",
+  "repository": {
+    "url": "https://github.com/Stason1985/page-anatomy",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "page-anatomy-spru",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": []
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp"
+    }
+  ]
+}
