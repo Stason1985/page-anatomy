@@ -19,7 +19,7 @@ npx -y skills add Stason1985/page-anatomy
 - CLI: `python3 skills/page-anatomy/scripts/page_anatomy.py --help`
 - Оффлайн-демо: `python3 skills/page-anatomy/scripts/page_anatomy.py --demo`
 - MCP: `https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp`
-- npm: `npx -y page-anatomy-spru`
+- npm: `npx -y @szhmi/page-anatomy-spru` (имя без области `page-anatomy-spru` временно недоступно: лимит npm на новые имена)
 
 ## MCP-сервер
 
