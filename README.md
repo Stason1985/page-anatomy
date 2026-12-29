@@ -21,6 +21,12 @@ npx -y skills add Stason1985/page-anatomy
 - MCP: `https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp`
 - npm: `npx -y page-anatomy-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/page-anatomy/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `page_anatomy_run, page_anatomy_demo, page_anatomy_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
